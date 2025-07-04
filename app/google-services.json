@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "596485547002",
+    "project_id": "howwefeeling-3386e",
+    "storage_bucket": "howwefeeling-3386e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596485547002:android:54aa05fd476d773b4c3a43",
+        "android_client_info": {
+          "package_name": "com.howwefeeling"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVd0qpYz2H-OwHiljDIDocR230fG6aIIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

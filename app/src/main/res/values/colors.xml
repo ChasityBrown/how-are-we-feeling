@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (Calming blues and greens for mental health) -->
+    <color name="primary">#4A90E2</color>
+    <color name="primary_dark">#357ABD</color>
+    <color name="primary_light">#7BB3F0</color>
+
+    <!-- Secondary Colors (Warm, supportive tones) -->
+    <color name="secondary">#68B68D</color>
+    <color name="secondary_dark">#4A9B6E</color>
+    <color name="secondary_light">#8BC8A8</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="text_hint">#3498DB</color>
+
+    <!-- Mood Colors -->
+    <color name="mood_happy">#F39C12</color>
+    <color name="mood_sad">#3498DB</color>
+    <color name="mood_anxious">#E74C3C</color>
+    <color name="mood_calm">#2ECC71</color>
+    <color name="mood_stressed">#E67E22</color>
+    <color name="mood_excited">#9B59B6</color>
+    <color name="mood_lonely">#95A5A6</color>
+    <color name="mood_grateful">#1ABC9C</color>
+
+    <!-- Status Colors -->
+    <color name="success">#27AE60</color>
+    <color name="warning">#F39C12</color>
+    <color name="error">#E74C3C</color>
+    <color name="info">#3498DB</color>
+
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
