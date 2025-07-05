@@ -32,7 +32,7 @@
                 android:id="@+id/categoryTextView"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="@drawable/category_badge_background"
+                android:background="@drawable/button_primary"
                 android:text="MentalHealthTips"
                 android:textColor="#FFFFFF"
                 android:textSize="11sp"
