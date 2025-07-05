@@ -46,29 +46,38 @@ class MoodPostsActivity : AppCompatActivity() {
     private fun getMoodBasedPosts(mood: String): List<Post> {
         return when (mood.lowercase()) {
             "happy" -> listOf(
-                Post("Celebrating Small Wins", "Remember to acknowledge your daily achievements, no matter how small they seem!", "MentalHealthTips"),
-                Post("Gratitude Practice", "Share three things you're grateful for today. Gratitude can amplify happiness!", "PositiveVibes")
+                Post(1, "Celebrating Small Wins","Remember to acknowledge your daily achievements, no matter how small they seem!",
+                    "MentalHealthTips", "Me","1720137600000", "Happy", true, 17),
+                Post(2, "Gratitude Practice", "Share three things you're grateful for today. Gratitude can amplify happiness!", "PositiveVibes", "Me",
+                     "1720137600000", "Happy", true, 17)
             )
             "sad" -> listOf(
-                Post("It's Okay to Feel Sad", "Sadness is a natural emotion. Allow yourself to feel it without judgment.", "EmotionalSupport"),
-                Post("Gentle Self-Care", "Try a warm bath, your favorite tea, or calling a friend who makes you smile.", "SelfCare")
+                Post(3, "It's Okay to Feel Sad", "Sadness is a natural emotion. Allow yourself to feel it without judgment.", "EmotionalSupport", "Me",
+                    "1720137600000", "Happy", true, 17),
+                Post(4, "Gentle Self-Care", "Try a warm bath, your favorite tea, or calling a friend who makes you smile.", "SelfCare", "Me",
+                    "1720137600000", "Happy", true, 17)
             )
             "anxious" -> listOf(
-                Post("Breathing Exercise", "Try the 4-7-8 technique: Inhale for 4, hold for 7, exhale for 8. Repeat 4 times.", "AnxietyHelp"),
-                Post("Grounding Technique", "Name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, 1 you can taste.", "Mindfulness")
+                Post(5, "Breathing Exercise", "Try the 4-7-8 technique: Inhale for 4, hold for 7, exhale for 8. Repeat 4 times.", "AnxietyHelp", "Me",
+                    "1720137600000", "Happy", true, 17),
+                Post(6, "Grounding Technique", "Name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, 1 you can taste.", "Mindfulness", "Me",
+                    "1720137600000", "Happy", true, 17)
             )
             "stressed" -> listOf(
-                Post("Quick Stress Relief", "Take 5 minutes to step outside, stretch, or listen to calming music.", "StressManagement"),
-                Post("Priority Setting", "Write down your tasks and focus on just the top 3 most important ones today.", "Productivity")
+                Post(7, "Quick Stress Relief", "Take 5 minutes to step outside, stretch, or listen to calming music.", "StressManagement", "Me",
+                    "1720137600000", "Happy", true, 17),
+                Post(8, "Priority Setting", "Write down your tasks and focus on just the top 3 most important ones today.", "Productivity", "Me",
+                    "1720137600000", "Happy", true, 17)
             )
             else -> listOf(
-                Post("Daily Reminder", "You are stronger than you think, and it's okay to take things one day at a time.", "Motivation")
+                Post(9, "Daily Reminder", "You are stronger than you think, and it's okay to take things one day at a time.", "Motivation", "Me",
+                    "1720137600000", "Happy", true, 17)
             )
         }
     }
 
     override fun onSupportNavigateUp(): Boolean {
-        onBackPressed()
+        onBackPressedDispatcher
         return true
     }
 }

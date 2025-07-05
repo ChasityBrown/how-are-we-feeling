@@ -30,6 +30,7 @@ class PostAdapter(private var posts: List<Post>) : RecyclerView.Adapter<PostAdap
                 postTitleTextView.text = post.title
                 postContentTextView.text = post.content
                 postAuthorTextView.text = "By: ${post.author}"
+                postCategoryTextView.text = post.category
             }
         }
     }
