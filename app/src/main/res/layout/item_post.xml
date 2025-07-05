@@ -29,7 +29,7 @@
 
             <!-- Category Badge -->
             <TextView
-                android:id="@+id/categoryTextView"
+                android:id="@+id/postCategoryTextView"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:background="@drawable/category_badge_background"
@@ -59,7 +59,7 @@
 
         <!-- Post Title -->
         <TextView
-            android:id="@+id/titleTextView"
+            android:id="@+id/postTitleTextView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Celebrating Small Wins"
@@ -72,7 +72,7 @@
 
         <!-- Post Content -->
         <TextView
-            android:id="@+id/contentTextView"
+            android:id="@+id/postContentTextView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Remember to acknowledge your daily achievements, no matter how small they seem!"
@@ -88,6 +88,17 @@
             android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:gravity="center_vertical">
+
+            <!-- Author -->
+            <TextView
+                android:id="@+id/postAuthorTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="By: Author Name"
+                android:textSize="12sp"
+                android:textColor="@color/text_hint"
+                android:textStyle="italic" />
 
             <!-- Like Button -->
             <LinearLayout
