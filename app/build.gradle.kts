@@ -10,7 +10,7 @@ plugins {
 
 android {
     namespace = "com.howwefeeling"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.howwefeeling"
@@ -83,6 +83,8 @@ dependencies {
 
     // Add the dependencies for any other desired Firebase products
     // https://firebase.google.com/docs/android/setup#available-libraries
+    implementation(libs.firebase.messaging)
+    implementation(libs.google.firebase.analytics)
     
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
