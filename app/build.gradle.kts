@@ -79,6 +79,10 @@ dependencies {
     // TODO: Add the dependencies for Firebase products you want to use
     // When using the BoM, don't specify versions in Firebase dependencies
     implementation(libs.firebase.analytics)
+    implementation(libs.google.firebase.auth.ktx)
+    implementation(libs.google.firebase.firestore.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.ktx.v292)
+    implementation(libs.androidx.fragment.ktx)
 
 
     // Add the dependencies for any other desired Firebase products
